@@ -63,7 +63,7 @@ CSW-Epic-Microsegmentation-Guide/
 
 [1 · Foundation](./phase-1-foundation/README.md) · [2 · Visibility](./phase-2-visibility/README.md) · [3 · Policy](./phase-3-policy-modeling/README.md) · [4 · Enforce](./phase-4-enforcement/README.md) · [5 · Operate](./phase-5-operations/README.md)
 
-Running a proof of value? Start with the [test plan](./validation/01-pov-test-plan.md). The audit mapping lives in [CSW-Compliance-Mapping](https://github.com/chandrapati/CSW-Compliance-Mapping) — [HIPAA](https://github.com/chandrapati/CSW-Compliance-Mapping/tree/main/HIPAA) and [HITRUST](https://github.com/chandrapati/CSW-Compliance-Mapping/tree/main/HITRUST-CSF). This repo is how the Epic tiers get built; those are what an assessor is shown.
+Running a proof of value? Start with the [test plan](./validation/01-pov-test-plan.md). The audit mapping lives in [CSW-Compliance-Reference-Designs](https://github.com/chandrapati/CSW-Compliance-Reference-Designs) — [HIPAA](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/tree/main/HIPAA) and [HITRUST](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/tree/main/HITRUST-CSF). This repo is how the Epic tiers get built; those are what an assessor is shown.
 
 ---
 
@@ -89,7 +89,7 @@ How to build the partner allowlist: [`phase-3-policy-modeling/02-interconnect-an
 
 | Repo | Use when |
 |------|----------|
-| [CSW-Compliance-Mapping](https://github.com/chandrapati/CSW-Compliance-Mapping) | **Start here for audit** — HIPAA §164.312, HITRUST, NIST control mapping and quarterly evidence playbook |
+| [CSW-Compliance-Reference-Designs](https://github.com/chandrapati/CSW-Compliance-Reference-Designs) | **Start here for audit** — HIPAA §164.312, HITRUST, NIST control mapping and quarterly evidence playbook |
 | [CSW-Policy-Lifecycle](https://github.com/chandrapati/CSW-Policy-Lifecycle) | ADM → publish → enforce deep dive (companion to Phase 3–4) |
 | [CSW-Identity-Integration-Guide](https://github.com/chandrapati/CSW-Identity-Integration-Guide) | Scope policy on AD / Entra users and clinical identity |
 | [CSW-Agent-Installation-Guide](https://github.com/chandrapati/CSW-Agent-Installation-Guide) | SCCM / Ansible agent rollout on Epic hosts |
@@ -100,15 +100,15 @@ How to build the partner allowlist: [`phase-3-policy-modeling/02-interconnect-an
 
 | Framework | Runbook | How this Epic guide uses it |
 |-----------|---------|-------------------------------|
-| [HIPAA Security Rule](https://github.com/chandrapati/CSW-Compliance-Mapping/tree/main/HIPAA) | [Technical runbook](https://github.com/chandrapati/CSW-Compliance-Mapping/blob/main/HIPAA/CSW-HIPAA-Technical-Runbook.md) | Phase 5 quarterly pack → §164.312 evidence |
-| [HIPAA 2025 NPRM](https://github.com/chandrapati/CSW-Compliance-Mapping/tree/main/HIPAA-2025-NPRM) | [NPRM runbook](https://github.com/chandrapati/CSW-Compliance-Mapping/blob/main/HIPAA-2025-NPRM/CSW-HIPAA-NPRM-Technical-Runbook.md) | Proposed mandatory segmentation narrative |
-| [HITRUST CSF v11](https://github.com/chandrapati/CSW-Compliance-Mapping/tree/main/HITRUST-CSF) | [HITRUST runbook](https://github.com/chandrapati/CSW-Compliance-Mapping/blob/main/HITRUST-CSF/CSW-HITRUST-Technical-Runbook.md) | Harmonized HIPAA + ISO evidence |
-| [NIST CSF 2.0](https://github.com/chandrapati/CSW-Compliance-Mapping/tree/main/NIST-CSF-2) | [CSF runbook](https://github.com/chandrapati/CSW-Compliance-Mapping/blob/main/NIST-CSF-2/CSW-CSF-Technical-Runbook.md) | PR.IR segmentation maturity |
-| [Compliance evidence playbook](https://github.com/chandrapati/CSW-Compliance-Mapping/blob/main/docs/compliance-evidence-playbook.md) | Universal 4-phase programme | Overlaps Phase 1–5 checklists here |
-| [Framework scope design](https://github.com/chandrapati/CSW-Compliance-Mapping/blob/main/docs/framework-scope-design.md) | Workshop aid | `ePHI-Zone` / `EHR` scope patterns → Epic tier tree |
+| [HIPAA Security Rule](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/tree/main/HIPAA) | [Reference design](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/HIPAA/CSW-HIPAA-Reference-Design.md) | Phase 5 quarterly pack → §164.312 evidence |
+| [HIPAA 2025 NPRM](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/tree/main/HIPAA-2025-NPRM) | [NPRM reference design](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/HIPAA-2025-NPRM/CSW-HIPAA-NPRM-Reference-Design.md) | Proposed mandatory segmentation narrative |
+| [HITRUST CSF v11](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/tree/main/HITRUST-CSF) | [HITRUST reference design](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/HITRUST-CSF/CSW-HITRUST-Reference-Design.md) | Harmonized HIPAA + ISO evidence |
+| [NIST CSF 2.0](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/tree/main/NIST-CSF-2) | [CSF reference design](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-CSF-2/CSW-CSF-Reference-Design.md) | PR.IR segmentation maturity |
+| [Compliance evidence playbook](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/docs/compliance-evidence-playbook.md) | Universal 4-phase programme | Overlaps Phase 1–5 checklists here |
+| [Framework scope design](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/docs/framework-scope-design.md) | Workshop aid | `ePHI-Zone` / `EHR` scope patterns → Epic tier tree |
 
 > **Suggested healthcare journey:**  
-> [Compliance evidence playbook](https://github.com/chandrapati/CSW-Compliance-Mapping/blob/main/docs/compliance-evidence-playbook.md) → **CSW-Epic-Microsegmentation-Guide** → [HIPAA runbook](https://github.com/chandrapati/CSW-Compliance-Mapping/blob/main/HIPAA/CSW-HIPAA-Technical-Runbook.md) → [CSW-Policy-Lifecycle](https://github.com/chandrapati/CSW-Policy-Lifecycle)
+> [Compliance evidence playbook](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/docs/compliance-evidence-playbook.md) → **CSW-Epic-Microsegmentation-Guide** → [HIPAA reference design](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/HIPAA/CSW-HIPAA-Reference-Design.md) → [CSW-Policy-Lifecycle](https://github.com/chandrapati/CSW-Policy-Lifecycle)
 
 ---
 

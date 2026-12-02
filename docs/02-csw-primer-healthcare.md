@@ -75,7 +75,7 @@ application and integration tiers — batch ETL windows will surprise you.
 | Prove blocking works | Denied Connections + negative functional test |
 | Show ongoing effectiveness | Quarterly inventory + drift report |
 
-Full mapping: [CSW-Compliance-Mapping — HIPAA](https://github.com/chandrapati/CSW-Compliance-Mapping/tree/main/HIPAA)
+Full mapping: [CSW-Compliance-Reference-Designs — HIPAA](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/tree/main/HIPAA)
 
 **Rollout guide:** [CSW-Epic-Microsegmentation-Guide](https://github.com/chandrapati/CSW-Epic-Microsegmentation-Guide) — Phase 5 §5.1 implements this pack for Epic estates.
 
