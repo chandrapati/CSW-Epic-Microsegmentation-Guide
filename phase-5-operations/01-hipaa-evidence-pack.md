@@ -3,16 +3,16 @@
 Quarterly export bundle for risk analysis and audit — maps to CSW
 artifacts and HIPAA §164.312 controls.
 
-Full framework mapping: [CSW-Compliance-Mapping — HIPAA](https://github.com/chandrapati/CSW-Compliance-Mapping/tree/main/HIPAA)
+Full framework mapping: [CSW-Compliance-Reference-Designs — HIPAA](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/tree/main/HIPAA)
 
 **Companion docs in this programme:**
 
 | Doc | Link |
 |-----|------|
-| HIPAA technical runbook | [CSW-HIPAA-Technical-Runbook.md](https://github.com/chandrapati/CSW-Compliance-Mapping/blob/main/HIPAA/CSW-HIPAA-Technical-Runbook.md) |
-| HIPAA 2025 NPRM (proposed rule) | [CSW-HIPAA-NPRM-Technical-Runbook.md](https://github.com/chandrapati/CSW-Compliance-Mapping/blob/main/HIPAA-2025-NPRM/CSW-HIPAA-NPRM-Technical-Runbook.md) |
-| HITRUST CSF v11 | [CSW-HITRUST-Technical-Runbook.md](https://github.com/chandrapati/CSW-Compliance-Mapping/blob/main/HITRUST-CSF/CSW-HITRUST-Technical-Runbook.md) |
-| Compliance evidence playbook | [compliance-evidence-playbook.md](https://github.com/chandrapati/CSW-Compliance-Mapping/blob/main/docs/compliance-evidence-playbook.md) |
+| HIPAA reference design | [CSW-HIPAA-Reference-Design.md](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/HIPAA/CSW-HIPAA-Reference-Design.md) |
+| HIPAA 2025 NPRM (proposed rule) | [CSW-HIPAA-NPRM-Reference-Design.md](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/HIPAA-2025-NPRM/CSW-HIPAA-NPRM-Reference-Design.md) |
+| HITRUST CSF v11 | [CSW-HITRUST-Reference-Design.md](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/HITRUST-CSF/CSW-HITRUST-Reference-Design.md) |
+| Compliance evidence playbook | [compliance-evidence-playbook.md](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/docs/compliance-evidence-playbook.md) |
 | Epic tier rollout (step-by-step) | [CSW-Epic-Microsegmentation-Guide](https://github.com/chandrapati/CSW-Epic-Microsegmentation-Guide) — Phase 5 §5.1 maps to this pack |
 
 ---

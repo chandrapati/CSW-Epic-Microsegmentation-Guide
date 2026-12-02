@@ -23,8 +23,8 @@ Fast navigation by question, Epic tier, and POV phase.
 | Integrate with Epic change control | [`phase-5-operations/02-change-management.md`](./phase-5-operations/02-change-management.md) |
 | Troubleshoot "policy not working" | [`phase-5-operations/03-troubleshooting.md`](./phase-5-operations/03-troubleshooting.md) |
 | Run a POV end-to-end | [`validation/01-pov-test-plan.md`](./validation/01-pov-test-plan.md) |
-| Map controls to HIPAA / HITRUST | [CSW-Compliance-Mapping — HIPAA](https://github.com/chandrapati/CSW-Compliance-Mapping/tree/main/HIPAA) |
-| Universal compliance evidence programme | [Compliance evidence playbook](https://github.com/chandrapati/CSW-Compliance-Mapping/blob/main/docs/compliance-evidence-playbook.md) |
+| Map controls to HIPAA / HITRUST | [CSW-Compliance-Reference-Designs — HIPAA](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/tree/main/HIPAA) |
+| Universal compliance evidence programme | [Compliance evidence playbook](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/docs/compliance-evidence-playbook.md) |
 
 ## By Epic tier
 
